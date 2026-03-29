@@ -1,0 +1,23 @@
+# Java
+*.class
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+# Virtual solutions
+.project
+.classpath
+.settings/
+bin/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
